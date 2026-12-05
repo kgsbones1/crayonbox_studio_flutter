@@ -1,4 +1,4 @@
-﻿import 'package:flutter/material.dart';
+﻿import 'package:material_ui/material_ui.dart';
 import 'models/art_models.dart';
 import 'ui/canvas_engine.dart';
 
@@ -159,7 +159,7 @@ class _StudioScreenState extends State<StudioScreen> {
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 itemCount: colors.length,
-                separatorBuilder: (_, _) => const SizedBox(width: 8),
+                separatorBuilder: (_, __) => const SizedBox(width: 8),
                 itemBuilder: (context, index) {
                   final color = colors[index];
                   final isSelected = _selectedColor == color;
@@ -221,7 +221,7 @@ class _StudioScreenState extends State<StudioScreen> {
                             _controller.appendPoint(details.localPosition);
                           }
                         },
-                        onPanEnd: (_) {
+                        onPanEnd: (__) {
                           if (_selectedUtensil != Utensil.stamp) {
                             _controller.endStroke();
                           }
@@ -307,7 +307,7 @@ class _StudioScreenState extends State<StudioScreen> {
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 itemCount: Utensil.values.length,
-                separatorBuilder: (_, _) => const SizedBox(width: 6),
+                separatorBuilder: (_, __) => const SizedBox(width: 6),
                 itemBuilder: (context, index) {
                   final utensil = Utensil.values[index];
                   final selected = _selectedUtensil == utensil;
@@ -331,7 +331,7 @@ class _StudioScreenState extends State<StudioScreen> {
                   scrollDirection: Axis.horizontal,
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                   itemCount: StickerType.values.length,
-                  separatorBuilder: (_, _) => const SizedBox(width: 8),
+                  separatorBuilder: (_, __) => const SizedBox(width: 8),
                   itemBuilder: (context, index) {
                     final st = StickerType.values[index];
                     final selected = _selectedSticker == st;
@@ -350,3 +350,4 @@ class _StudioScreenState extends State<StudioScreen> {
     );
   }
 }
+

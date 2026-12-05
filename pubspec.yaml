@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: any
   image_picker: ^1.1.2
   gal: ^2.3.0
 
